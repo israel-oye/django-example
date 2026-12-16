@@ -30,7 +30,9 @@ SECRET_KEY = os.getenv("SECRET_KEY", 'django-insecure-un)fu&efqq#gdyq)9ex291$t49
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "django-example-ds5b.onrender.com"
+]
 
 
 # Application definition
